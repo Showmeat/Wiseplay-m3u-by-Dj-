@@ -1,0 +1,13 @@
+#EXTM3U
+
+#EXTINF:-1,หนังไทย
+http://43.229.132.25:80/play/bQ-fFu7dMOtIPDjoXbK1w5H53SITSMYtRd-Oqf6wLL0/m3u8
+
+#EXTINF:-1,ซีรีส์อินเตอร์
+http://43.229.132.25:80/play/bQ-fFu7dMOtIPDjoXbK1w_5cOTPtf2-yuYVaNlq13GI/m3u8
+
+#EXTINF:-1,iplaymedia
+http://43.229.132.25:80/play/bQ-fFu7dMOtIPDjoXbK1w0oWEYO_FOJVpIFrwrh9dqo/m3u8
+
+#EXTINF:-1,หนังเอเชีย
+http://43.229.132.25:80/play/bQ-fFu7dMOtIPDjoXbK1wwRB5fluemONXXZNwQoTE3k/m3u8
